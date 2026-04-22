@@ -1,0 +1,471 @@
+<!DOCTYPE html>
+<html lang="es">
+
+    <head>
+        <meta charset="UTF-8"/>
+	    <link rel="icon" type="image/png" href="img/favicon.png"/>
+        <link rel="stylesheet" type="text/css" href="css/style.css"/>
+        <script src="js/script2.js" type="text/javascript" defer></script>         
+        <title>Comwooder</title>
+    </head>
+
+    <body id="inicio">
+
+        <nav>
+
+            <img class="madera" src="img/cenefa.png" alt="">
+
+            <div class="header-section container">
+                <img class="logo" src="img/logoshop.png" alt="">
+                <h1>Comwooder</h1>
+                <aside>
+                    <a href="#inicio">Inicio</a>
+                    <a href="#destacados">Destacados</a>
+                    <a href="#articulos">Árticulos</a>
+                    <a href="#contacto">Contacto</a>
+                </aside>
+                <div>
+                    <img onclick="showCart(this)" class="cart" src="img/cart.png" alt="">
+                    <p class="count-product">0</p>
+                </div>
+                <div class="cart-products" id="products-id">
+                    <p class="close-btn" onclick="closeBtn()">X</p>
+                    <h3><u>Mi carrito</u></h3>
+                        <div class="card-items">
+                        <!-- <div> </div> -->
+                        </div>
+                    <h2>Total: €<strong class="price-total">0</strong></h2>
+                </div>
+            </div>
+
+            <img class="madera" src="img/cenefa.png" alt="">
+
+        </nav>
+    
+        <header id="arriba">
+
+            <section>
+
+                <div class="deslizar">
+
+                    <h2 class="desliza s1">Informática<br/>para su hogar</h2>
+                    <h2 class="desliza s2">Electrónica<br/>y diseño<br/>compatibles</h2>
+                    <h2 class="desliza s3">Periféricos<br/>acordes a<br/>su salón</h2>
+
+                </div>
+                
+            </section>
+
+            <div>
+
+                <svg class="ondas" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 24 150 28" preserveAspectRatio="none" shape-rendering="auto">
+                    
+                    <defs>
+                        <path id="gentle-wave" d="M-160 44c30 0 58-18 88-18s 58 18 88 18 58-18 88-18 58 18 88 18 v44h-352z" />
+                    </defs>
+
+                    <g class="ondeado">
+                        <use xlink:href="#gentle-wave" x="48" y="0" fill="rgba(255,255,255,0.7)" />
+                        <use xlink:href="#gentle-wave" x="48" y="3" fill="rgba(255,255,255,0.5)" />
+                        <use xlink:href="#gentle-wave" x="48" y="5" fill="rgba(255,255,255,0.3)" />
+                        <use xlink:href="#gentle-wave" x="48" y="7" fill="#fff" />
+                    </g>
+
+                </svg>
+
+            </div>
+
+        </header>
+            
+
+        <main id="destacados"> <!-- class="products" aquí en vez de solo en 'principal2' debería abarcar también 'principal1' -->
+
+            <div class="carrusel-contenedor">
+
+                <div class="principal1 slide active">
+                    
+                    <section>
+
+                        <div class="img_recaja">
+
+                            <img src="img/0/3-/2.jpg" alt="Teclado Oferta A" class="img_original"/>
+                            <img src="img/0/3-/1.jpg" alt="Teclado Oferta B" class="img_oculta"/>
+
+                        </div>
+
+                        <article class="marca3">
+
+                            <h2>〽️<i>OFERTA</i></h2>
+                            <h3>NovaType<br/>NTK-100</h3>
+                            <p>
+                                <b>Peso:</b> 600 g<br/>
+                                <b>Conexión:</b> Bluetooth 5.0<br/>
+                                <b>Batería:</b> 8 meses<br/>
+                                <b>Material:</b> Nogal marino<br/>
+                                <b>Teclas:</b> Mecánicas, cuadradas<br/>
+                                <b>Nºs de teclas:</b> 104<br/>
+                                <b>RGB:</b> No<br/>
+                                <b>Reposamanos:</b> No
+                            </p>
+
+                        </article>
+
+                    </section>
+                    
+
+                    <section>
+                        
+                        <div class="img_recaja">
+
+                            <img src="img/0/4-/3.jpg" alt="Teclado Recomendado A" class="img_original"/>
+                            <img src="img/0/4-/5.jpg" alt="Teclado Recomendado B" class="img_oculta"/>
+
+                        </div>
+                        
+                        <article class="marca4">
+
+                            <h2>✔️<i>RECOMENDADO</i></h2>
+                            <h3>AeroLeaf<br/>AL-Mechin</h3>
+                            <p>
+                                <b>Peso:</b> 550 g<br/>
+                                <b>Conexión:</b> RF y Bluetooth<br/>
+                                <b>Batería:</b> 12 meses<br/>
+                                <b>Material:</b> Manzano<br/>
+                                <b>Teclas:</b> Mecánicas, cuadradas<br/>
+                                <b>Nºs de teclas:</b> 85<br/>
+                                <b>RGB:</b> No<br/>
+                                <b>Reposamanos:</b> No
+                            </p>
+
+                        </article>
+
+                    </section>
+
+                </div>
+
+                <div class="principal1 slide">
+                    
+                    <section>
+                        
+                        <div class="img_recaja">
+
+                            <img src="img/0/6-/0.jpg" alt="Teclado Novedad A" class="img_original"/>
+                            <img src="img/0/6-/1.jpg" alt="Teclado Novedad B" class="img_oculta"/>
+
+                        </div>
+
+                        <article class="marca6">
+
+                            <h2>⭕<i>NOVEDAD</i></h2>
+                            <h3>QWERTY<br/>Pro QP-56</h3>
+                            <p>
+                                <b>Peso:</b> 490 g<br/>
+                                <b>Conexión:</b> Bluetooth 4.2<br/>
+                                <b>Batería:</b> 6 meses<br/>
+                                <b>Material:</b> Nogal negro<br/>
+                                <b>Teclas:</b> Mecánicas, redondas<br/>
+                                <b>Nºs de teclas:</b> 104<br/>
+                                <b>RGB:</b> No<br/>
+                                <b>Reposamanos:</b> No
+                            </p>
+
+                        </article>
+
+                    </section>
+                    
+
+                    <section>
+                        
+                        <div class="img_recaja">
+
+                            <img src="img/0/11-/6.jpg" alt="Teclado Próximo A" class="img_original"/>
+                            <img src="img/0/11-/7.jpg" alt="Teclado Próximo B" class="img_oculta"/>
+
+                        </div>
+
+                        <article class="marca11">
+
+                            <h2>➰<i>PROXIMAMENTE</i></h2>
+                            <h3>TechWood<br/>TW-90</h3>
+                            <p>
+                                <b>Peso:</b> 620 g<br/>
+                                <b>Conexión:</b> Bluetooth 5.0<br/>
+                                <b>Batería:</b> 10 meses<br/>
+                                <b>Material:</b> Nogal<br/>
+                                <b>Teclas:</b> Mecánicas, cuadradas<br/>
+                                <b>Nºs de teclas:</b> 95<br/>
+                                <b>RGB:</b> No<br/>
+                                <b>Reposamanos:</b> Si
+                            </p>
+
+                        </article>
+
+                    </section>
+
+                </div>
+
+                    <button class="btn-prev" onclick="cambiarSlide(-1)">&#10094;</button>
+                    <button class="btn-next" onclick="cambiarSlide(1)">&#10095;</button>
+
+            </div> <!--carrusel-contenedor FIN-->
+
+            <section class="principal2 products" id="articulos">
+
+                <aside>
+
+                    <figure class="carts">
+                        <a href="" data-id="1" class="btn-add-cart"><span>20</span> € 🛒</a>
+                        <img class="resource" src="img/0/0/2.jpg"/>
+                        <p class="title">EliteKeys EK-LT50</p>
+                    </figure>
+
+                    <article>              
+
+                        <input id="contador0" type="hidden" value="0"/>
+                        <img id="articulo0" onclick="alternar('0')" src="img/0/0/2.jpg" alt="Teclado0"/>                    
+
+                        <div class="marca0">
+                            <h3 class>EliteKeys<br/>EK-LT50</h3>
+                            <p>
+                                <b>Peso:</b> 500 g<br/>
+                                <b>Conexión:</b> Bluetooth y RF<br/>
+                                <b>Batería:</b> 9 meses<br/>
+                                <b>Material:</b> Abedul y resina<br/>
+                                <b>Teclas:</b> Mecánicas, cuadradas<br/>
+                                <b>Nºs de teclas:</b> 100<br/>
+                                <b>RGB:</b> No<br/>
+                                <b>Reposamanos:</b> Si                       
+                            </p>
+                        </div>                    
+
+                    </article>
+
+                </aside>
+                
+                <aside>
+
+                    <figure class="carts">
+                        <a href="" data-id="2" class="btn-add-cart"><span>25</span> € 🛒</a>
+                        <img class="resource" src="img/0/1/2.jpg"/>
+                        <p class="title">FlexiKeys FK-Silent</p>
+                    </figure>
+
+                    <article>
+                        
+                        <input id="contador1" type="hidden" value="0"/>
+                        <img id="articulo1" onclick="alternar('1')" src="img/0/1/2.jpg" alt="Teclado1"/>                    
+
+                        <div class="marca1">
+                            <h3>FlexiKeys<br/>FK-Silent</h3>
+                            <p>
+                                <b>Peso:</b> 480 g<br/>
+                                <b>Conexión:</b> Bluetooth 4.0<br/>
+                                <b>Batería:</b> 5 meses<br/>
+                                <b>Material:</b> Cedro y plástico<br/>
+                                <b>Teclas:</b> Mecánicas, cuadradas<br/>
+                                <b>Nºs de teclas:</b> 100<br/>
+                                <b>RGB:</b> Si<br/>
+                                <b>Reposamanos:</b> No
+                            </p>
+                        </div>                    
+
+                    </article>
+
+                </aside>
+
+                <aside>
+
+                    <figure class="carts">
+                        <a href="" data-id="3" class="btn-add-cart"><span>30</span> € 🛒</a>
+                        <img class="resource" src="img/0/2/2.jpg"/>
+                        <p class="title">Hyperclick HCK-160</p>
+                    </figure>
+
+                    <article>
+                        
+                        <input id="contador2" type="hidden" value="0"/>
+                        <img id="articulo2" onclick="alternar('2')" src="img/0/2/2.jpg" alt="Teclado2"/>
+                        
+                        <div class="marca2">
+                            <h3>Hyperclick<br/>HCK-160</h3>
+                            <p>
+                                <b>Peso:</b> 700 g<br/>
+                                <b>Conexión:</b> Bluetooth y RF<br/>
+                                <b>Batería:</b> 7 meses<br/>
+                                <b>Material:</b> Nogal rodado<br/>
+                                <b>Teclas:</b> Mecánicas, en dados<br/>
+                                <b>Nºs de teclas:</b> 104<br/>
+                                <b>RGB:</b> Si<br/>
+                                <b>Reposamanos:</b> No
+                            </p>
+                        </div>                    
+
+                    </article>
+
+                </aside>
+
+                <aside>
+
+                    <figure class="carts">
+                        <a href="" data-id="4" class="btn-add-cart"><span>22</span> € 🛒</a>
+                        <img class="resource" src="img/0/7/2.jpg"/>
+                        <p class="title">StarType ST-Max</p>
+                    </figure>
+
+                    <article>
+                        
+                        <input id="contador7" type="hidden" value="0"/>
+                        <img id="articulo7" onclick="alternar('7')" src="img/0/7/2.jpg" alt="Teclado7"/>
+                        
+                        <div class="marca7">
+                            <h3>StarType<br/>ST-Max</h3>
+                            <p>
+                                <b>Peso:</b> 530 g<br/>
+                                <b>Conexión:</b> Bluetooth 5.0<br/>
+                                <b>Batería:</b> 11 meses<br/>
+                                <b>Material:</b> Abedul<br/>
+                                <b>Teclas:</b> Mecánicas, cuadradas<br/>
+                                <b>Nºs de teclas:</b> 88<br/>
+                                <b>RGB:</b> No<br/>
+                                <b>Reposamanos:</b> Si                            
+                            </p>
+                        </div>                    
+
+                    </article>
+
+                </aside>
+
+                <aside>
+
+                    <figure class="carts">
+                        <a href="" data-id="5" class="btn-add-cart"><span>27</span> € 🛒</a>
+                        <img class="resource" src="img/0/8/2.jpg"/>
+                        <p class="title">CompEase CE-R10</p>
+                    </figure>
+
+                    <article>
+
+                        <input id="contador8" type="hidden" value="0"/>
+                        <img id="articulo8" onclick="alternar('8')" src="img/0/8/2.jpg" alt="Teclado8"/>                    
+
+                        <div class="marca8">
+                            <h3>CompEase<br/>CE-R10</h3>
+                            <p>
+                                <b>Peso:</b> 460 g<br/>
+                                <b>Conexión:</b> Bluetooth 4.2<br/>
+                                <b>Batería:</b> 8 meses<br/>
+                                <b>Material:</b> Nogal viejo<br/>
+                                <b>Teclas:</b> Mecánicas, cuadradas<br/>
+                                <b>Nºs de teclas:</b> 101<br/>
+                                <b>RGB:</b> No<br/>
+                                <b>Reposamanos:</b> No                            
+                            </p>
+                        </div>                    
+
+                    </article>
+
+                </aside>
+
+                <aside>
+
+                    <figure class="carts">
+                        <a href="" data-id="6" class="btn-add-cart"><span>32</span> € 🛒</a>
+                        <img class="resource" src="img/0/10/2.jpg"/>
+                        <p class="title">ZetaGear ZG-1200</p>
+                    </figure>
+                    
+                    <article>
+
+                        <input id="contador10" type="hidden" value="0"/>
+                        <img id="articulo10" onclick="alternar('10')" src="img/0/10/2.jpg" alt="Teclado10"/>                    
+
+                        <div class="marca10">
+                            <h3>ZetaGear<br/>ZG-1200</h3>
+                            <p>
+                                <b>Peso:</b> 640 g<br/>
+                                <b>Conexión:</b> Bluetooth 5.0<br/>
+                                <b>Batería:</b> 6 meses<br/>
+                                <b>Material:</b> Nogal<br/>
+                                <b>Teclas:</b> Mecánicas, cuadradas<br/>
+                                <b>Nºs de teclas:</b> 120<br/>
+                                <b>RGB:</b> Si<br/>
+                                <b>Reposamanos:</b> No                            
+                            </p>
+                        </div>                    
+
+                    </article>
+
+                </aside>
+
+            </section>
+
+        </main>
+
+
+        <footer>
+
+            <div class="ondeo">  
+            </div>
+            
+            <div class="pie" id="contacto">
+
+                <section>
+                    <a href="#arriba"><img src="img/facebook.png" alt="imagen"/></a>
+                    <a href="#arriba"><img src="img/twitter.png" alt="imagen"/></a>
+                    <a href="#arriba"><img src="img/instagram.png" alt="imagen"/></a>
+                    <a href="#arriba"><img src="img/rss.png" alt="imagen"/></a>
+                </section>
+
+                <a href="#arriba">
+                    <img src="img/isometrica.png" alt="salón isométrico" class="logome"/>
+                </a>
+
+                <aside>
+                    
+                    <h3>Contacto</h3>
+
+                    <form action="" method="POST">
+
+                        <input type="text" name="nombre" placeholder="|Nombre|" value=""/>
+                        <input type="email" name="correo" placeholder="|Correo Electrónico| " value=""/>
+                        <input type="text" name="comentario" placeholder="|Comentario|" value=""/>
+
+                        <select name="motivo">
+                            <option value="">|Motivo de su consulta|</option>
+                            <option value="sugerir">Sugerencias</option>
+                            <option value="problem">Problemas</option>
+                            <option value="pregunta">Preguntas</option>
+                            <option value="precio">Precios</option>
+                            <object value="oferta">Ofertas</object>
+                            <option value="novedad">Novedades</option>                      
+                        </select>
+                        
+                        <input type="reset" value="Enviar »"/>
+
+                    </form>
+
+                </aside>               
+                
+            </div>
+
+            <svg>
+                <clipPath id="ola" clipPathUnits="objectBoundingBox">
+                    <path class="st0" d="M1,0c0,0-0.3,0.1-0.5,0.1S0.3,0,0,0.1V1h1L1,0z"/>
+                </clipPath>
+            </svg>
+           
+        </footer>
+
+        <script>
+            function showCart(x){
+                document.getElementById("products-id").style.display = "block";
+            }
+            function closeBtn(){
+                document.getElementById("products-id").style.display = "none";
+            }
+        </script>
+        
+        <script src="js/script1.js" type="text/javascript" defer></script>
+
+    </body>
+</html>
